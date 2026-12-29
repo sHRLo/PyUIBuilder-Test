@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#0F6CBD"
+backgroundColor = "#F6F8FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172033"
+borderColor = "#DCE3EE"
+chartCategoricalColors = ["#0F6CBD", "#00A6A6", "#F4A261", "#7C3AED", "#E76F51", "#64748B"]
+baseRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1.5rem"
+paddingBottom = "1rem"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF3F8"
+textColor = "#172033"
+borderColor = "#DCE3EE"
